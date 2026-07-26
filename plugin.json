@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "ihub-plugin-json-tools",
   "name": "JSON Tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A self-contained offline JSON formatter, minifier, validator, and clipboard helper.",
   "author": "iHub",
   "license": "MIT",

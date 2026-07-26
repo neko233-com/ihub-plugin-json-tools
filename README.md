@@ -8,7 +8,7 @@
 
 也可以将本目录原样放进一个 GitHub 仓库后，从 iHub 导入 `github:owner/repository`。导入器只克隆仓库并读取已提交的构建文件；它不需要、也不会运行 `npm install`、`pnpm install`、构建脚本或 Git hook。
 
-`https://github.com/neko233-com/ihub-plugin-json-tools` 的官方远程仓库/不可变发行版尚未在本目录中得到证明。因此主仓的 official registry 和 lock 条目仍是 `bootstrap`，不能把它当作已经 hash-locked 的远程可安装版本。
+官方仓库已发布 [`v1.0.1`](https://github.com/neko233-com/ihub-plugin-json-tools/tree/v1.0.1) 标签。可从 iHub 导入 `neko233-com/ihub-plugin-json-tools@v1.0.1`；主仓 registry lock 记录该标签解析出的 commit 与已提交前端文件的 SHA-256。它没有原生二进制，也没有发布者签名验证；不要把这件事误称为完整供应链签名。
 
 ## 包内容
 
